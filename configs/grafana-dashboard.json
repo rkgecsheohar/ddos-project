@@ -1,0 +1,28 @@
+{
+  "annotations": {
+    "list": []
+  },
+  "panels": [
+    {
+      "title": "Packets Processed",
+      "type": "timeseries",
+      "targets": [
+        {
+          "expr": "packet_count"
+        }
+      ]
+    },
+    {
+      "title": "Blocked IPs",
+      "type": "stat",
+      "targets": [
+        {
+          "expr": "blocked_ips_total"
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 36,
+  "title": "eBPF DDoS Dashboard",
+  "version": 1
+}

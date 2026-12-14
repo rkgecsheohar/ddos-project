@@ -1,0 +1,15 @@
+groups:
+  - name: ddos-alerts
+
+    rules:
+      - alert: HighBlockedIPs
+
+        expr: blocked_ips_total > 10
+
+        for: 1m
+
+        labels:
+          severity: critical
+
+        annotations:
+          summary: "High number of blocked IPs detected"
